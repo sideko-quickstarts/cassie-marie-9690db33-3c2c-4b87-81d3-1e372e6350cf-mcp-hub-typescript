@@ -1,0 +1,929 @@
+{
+  "id": "a74461f4-6283-4ba3-b6ef-fe70bf4a5690",
+  "tracked_paths": [
+    {
+      "editable": true,
+      "path": ".github/workflows/publish.yml"
+    },
+    {
+      "editable": true,
+      "path": ".github/workflows/run-tests.yml"
+    },
+    {
+      "editable": true,
+      "path": ".gitignore"
+    },
+    {
+      "editable": false,
+      "path": "biome.json"
+    },
+    {
+      "editable": false,
+      "path": "jest.config.json"
+    },
+    {
+      "editable": false,
+      "path": "jest.setup.js"
+    },
+    {
+      "editable": true,
+      "path": "package.json"
+    },
+    {
+      "editable": true,
+      "path": "src/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/client.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/environment.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/auth/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/auth/index.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/auth/refresh/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/auth/refresh/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/connections/auth/refresh/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/auth/refresh/resource-client.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/connections/auth/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/auth/resource-client.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/auth/start/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/auth/start/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/connections/auth/start/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/auth/start/resource-client.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/auth/status/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/auth/status/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/connections/auth/status/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/auth/status/resource-client.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/capabilities/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/capabilities/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/connections/capabilities/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/capabilities/resource-client.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/completions/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/completions/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/connections/completions/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/completions/resource-client.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/connect/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/connect/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/connections/connect/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/connect/resource-client.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/disconnect/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/disconnect/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/connections/disconnect/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/disconnect/resource-client.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/events/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/events/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/connections/events/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/events/resource-client.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/index.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/initialize/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/initialize/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/connections/initialize/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/initialize/resource-client.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/logging/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/logging/index.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/logging/level/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/logging/level/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/connections/logging/level/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/logging/level/resource-client.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/connections/logging/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/logging/resource-client.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/logs/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/logs/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/connections/logs/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/logs/resource-client.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/ping/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/ping/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/connections/ping/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/ping/resource-client.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/prompts/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/prompts/get/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/prompts/get/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/connections/prompts/get/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/prompts/get/resource-client.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/prompts/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/connections/prompts/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/prompts/resource-client.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/connections/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/resource-client.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/resource-templates/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/resource-templates/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/connections/resource-templates/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/resource-templates/resource-client.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/resources/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/resources/cache/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/resources/cache/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/connections/resources/cache/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/resources/cache/resource-client.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/resources/index.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/resources/read/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/resources/read/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/connections/resources/read/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/resources/read/resource-client.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/connections/resources/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/resources/resource-client.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/resources/subscribe/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/resources/subscribe/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/connections/resources/subscribe/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/resources/subscribe/resource-client.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/resources/unsubscribe/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/resources/unsubscribe/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/connections/resources/unsubscribe/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/resources/unsubscribe/resource-client.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/roots/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/roots/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/connections/roots/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/roots/resource-client.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/secrets/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/secrets/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/connections/secrets/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/secrets/resource-client.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/server-info/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/server-info/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/connections/server-info/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/server-info/resource-client.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/status/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/status/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/connections/status/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/status/resource-client.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/stream/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/stream/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/connections/stream/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/stream/resource-client.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/tools/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/tools/call/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/tools/call/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/connections/tools/call/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/tools/call/resource-client.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/tools/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/connections/tools/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/connections/tools/resource-client.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/index.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/requests/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/requests/cancel/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/requests/cancel/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/requests/cancel/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/requests/cancel/resource-client.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/requests/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/requests/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/requests/resource-client.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/auth-flow-result.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/auth-start-body-strategy-enum.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/auth-start-body.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/auth-status.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/capabilities.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/connection-auth-state-enum.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/connection-create-request-auth-mode-enum.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/connection-create-request-transport-config-type-enum.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/connection-create-request-transport-config.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/connection-create-request.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/connection-id-completions-body.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/connection-id-secrets-body.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/connection-lifecycle-state-enum.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/connection-status-auth-state-enum.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/connection-status-enum.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/connection-status-last-error.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/connection-status-lifecycle-state-enum.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/connection-status-transport-state-enum.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/connection-status.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/connection-summary-status-enum.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/connection-summary-transport-type-enum.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/connection-summary.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/connection-transport-type-enum.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/connection.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/connections-logs-list-level-enum.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/event-record.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/types/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/initialization-result.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/inline-response200.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/inline-response2001.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/inline-response20010.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/inline-response20011.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/inline-response2002.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/inline-response2003.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/inline-response2004.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/inline-response2005.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/inline-response2006.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/inline-response2007.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/inline-response2008.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/inline-response2009.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/log-entry-level-enum.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/log-entry.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/logging-level-body-level-enum.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/logging-level-body.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/prompt-metadata.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/prompt-name-get-body.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/prompt.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/request-record-status-enum.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/request-record.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/resource-metadata.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/resource-template.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/resources-read-body.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/resources-subscribe-body.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/resources-unsubscribe-body.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/root.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/server-info.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/tool-metadata.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/tool-name-call-body.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/connections-auth-refresh.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/connections-auth-start.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/connections-auth-status.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/connections-auth.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/connections-capabilities.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/connections-completions.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/connections-connect.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/connections-disconnect.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/connections-events.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/connections-initialize.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/connections-logging-level.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/connections-logs.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/connections-ping.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/connections-prompts-get.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/connections-prompts.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/connections-resource-templates.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/connections-resources-cache.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/connections-resources-read.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/connections-resources-subscribe.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/connections-resources-unsubscribe.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/connections-resources.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/connections-roots.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/connections-secrets.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/connections-server-info.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/connections-status.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/connections-stream.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/connections-tools-call.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/connections-tools.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/connections.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/requests-cancel.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/requests.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "tsconfig.json"
+    }
+  ]
+}
